@@ -1,0 +1,22 @@
+# credentials & secrets
+.env
+*.env
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# generated batch artifacts — never commit user images or generated output.
+# Ignores every input*/output* directory (canonical + ad-hoc test dirs).
+input*/
+output*/
+
+# OS / editor
+.DS_Store
